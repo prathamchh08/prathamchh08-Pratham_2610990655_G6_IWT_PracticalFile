@@ -1,0 +1,25 @@
+<!DOCTYPE html> <html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Accessible Student Portal (WCAG 2.1)</title>
+    <style>         a:focus, input:focus, button:focus { outline: 3px solid #2563eb; outlineoffset: 2px; }
+        .skip-link { position: absolute; left: -999px; }
+        .skip-link:focus { position: static; background: #1e293b; color: #fff; padding: 4px 8px; }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header role="banner">
+        <img src="logo.png" alt="Chitkara University Official Crest">
+        <nav aria-label="Primary Navigation"><a href="#main-content">Courses</a> | <a href="#support">Support</a></nav>
+    </header>
+    <main id="main-content">
+        <form aria-labelledby="form-heading">
+            <h2 id="form-heading">Accessible Library Book Search</h2>
+            <label for="book-query">Enter Book Title or ISBN:</label>
+            <input id="book-query" type="text" aria-required="true">
+            <button type="submit">Search Catalog</button>
+        </form>
+    </main>
+</body>
+</html>

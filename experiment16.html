@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pseudo-classes & Pseudo-elements</title>
+    <style>
+        .notice-title::before { content: "NOTICE: "; color: #b91c1c; font-weight: 
+bold; }
+        .external-doc::after { content: " [PDF]"; color: #1d4ed8; font-size: 0.85em; }         .action-link:hover { color: #b91c1c; text-decoration: underline; }         li:nth-child(odd) { background-color: #f1f5f9; }
+    </style>
+</head>
+<body>
+    <h2 class="notice-title">End Semester Practical Schedule</h2>     <ul>
+        <li><a href="#" class="action-link external-doc">Download Date Sheet</a></li>         <li><a href="#" class="action-link external-doc">Lab Seating Plan</a></li>
+    </ul>
+</body>
+</html>

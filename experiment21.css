@@ -1,0 +1,5 @@
+<!-- Optimized Media & Resource Loading -->
+<link rel="stylesheet" href="app.min.css">
+<img src="event_stage.webp" alt="Event Stage" width="800" height="450" loading="lazy">
+<video controls preload="none" poster="thumb.webp">
+    <source src="highlights_optimized.mp4" type="video/mp4"> </video>

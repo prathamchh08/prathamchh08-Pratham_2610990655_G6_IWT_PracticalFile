@@ -1,0 +1,27 @@
+<!DOCTYPE html> <html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Portal</title>
+</head>
+<body>
+    <h2>Chitkara University - Student Registration Form</h2>
+    <form action="/register" method="post">
+        <p>Full Name: <input type="text" name="fullname" placeholder="Enter Full Name"></p>
+        <p>Portal Password: <input type="password" name="pwd"></p>         <p>Gender: 
+            <input type="radio" name="gender" value="M"> Male             <input type="radio" name="gender" value="F"> Female
+        </p>
+        <p>Branch:
+            <select name="branch">
+                <option value="cse">B.E. Computer Science (CSE)</option>
+                <option value="ai">B.E. CSE (AI & ML)</option>
+            </select>
+        </p>
+        <p>Technical Interests:
+            <input type="checkbox" name="skill" value="web"> Web Dev             <input type="checkbox" name="skill" value="cloud"> Cloud
+        </p>
+        <p>Address:<br><textarea name="address" rows="2" cols="35"></textarea></p>
+        <button type="submit">Register</button>
+        <button type="reset">Clear Form</button>
+    </form>
+</body>
+</html>

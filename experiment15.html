@@ -1,0 +1,24 @@
+<!DOCTYPE html> <html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Chronicle - Responsive News Portal</title>
+    <style>         html { font-size: 16px; }
+        .hero-banner { min-height: 15vh; background: #0f172a; color: #fff; padding: 
+1.2rem; }
+        .news-grid { display: flex; gap: 1rem; padding: 1rem; }
+        .article-col { flex: 1; border: 1px solid #cbd5e1; padding: 0.8rem; }
+        @media (max-width: 768px) {
+            .news-grid { flex-direction: column; }             html { font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+    <header class="hero-banner"><h1>The Campus Chronicle</h1></header>
+    <main class="news-grid">
+        <article class="article-col"><h2>AI Research Lab Inaugurated</h2><p>New GPU cluster available for CSE undergraduates.</p></article>
+        <article class="article-col"><h2>Inter-University Sports Meet</h2><p>Chitkara 
+University wins overall athletics trophy.</p></article>
+    </main>
+</body>
+</html>

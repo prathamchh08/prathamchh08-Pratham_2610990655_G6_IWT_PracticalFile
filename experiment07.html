@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Validated Student Registration Form</title>
+</head>
+<body>
+    <h2>Student Registration (HTML5 Validation Enabled)</h2>
+    <form action="/submit" method="post">         <p>Roll Number (10 digits): 
+           <input type="text" name="roll" required pattern="[0-9]{10}" maxlength="10" title="Enter 10-digit University Roll No"></p>
+        <p>University Email: 
+           <input type="email" name="email" required placeholder="name@chitkara.edu.in"></p>         <p>Age (17 to 25): 
+           <input type="number" name="age" min="17" max="25" required></p>         <p>Password (Min 8 chars): 
+           <input type="password" name="pass" minlength="8" maxlength="20" required>
+</p>
+        <button type="submit">Validate & Submit</button>
+    </form>
+</body>
+</html>

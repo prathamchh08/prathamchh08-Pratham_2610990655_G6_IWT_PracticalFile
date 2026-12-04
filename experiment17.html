@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Transforms, Transitions & Keyframes</title>
+    <style>
+        @keyframes pulseBadge {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.06); }             100% { transform: scale(1); }
+        }
+        .live-badge {             display: inline-block;             background: #dc2626;             color: #fff;             padding: 4px 10px;             animation: pulseBadge 2s infinite;
+        }
+        .anim-btn {             background: #1d4ed8;             color: #fff;             padding: 8px 16px;             border: none;             transition: transform 0.3s ease, background-color 0.3s ease;         }
+        .anim-btn:hover { transform: translateY(-3px) scale(1.03); background: 
+#1e40af; }
+    </style>
+</head>
+<body>
+    <span class="live-badge">LIVE EVENT</span>
+    <h2>Interactive UI Animations Demo</h2>
+    <button class="anim-btn">Hover to Transform</button>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html> <html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors & Specificity</title>
+    <style>
+        /* Inheritance from body */         body { font-family: Arial, sans-serif; color: #334155; }
+        /* Element Selector (Specificity: 0,0,1) */         p { color: #475569; }
+        /* Class Selector (Specificity: 0,1,0) */
+        .highlight { color: #1d4ed8; font-weight: bold; }         /* ID Selector (Specificity: 1,0,0) - Overrides class */
+        #special-id { color: #b91c1c; }         /* Attribute Selector */         a[target="_blank"] { background-color: #fef9c3; padding: 2px 5px; }
+        /* Combined Descendant Selector */
+        div.card > span { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Student Profile: Pratham Chhabra</h2>
+        <p>Element selector text (inherited font-family).</p>
+        <p class="highlight">Class selector overrides element selector.</p>
+        <p id="special-id" class="highlight">ID selector overrides class selector due to higher specificity.</p>
+        <span>Direct child combinator span</span> | <a href="#" target="_blank">Portfolio Link</a>
+    </div>
+</body>
+</html>
